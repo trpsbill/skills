@@ -5,8 +5,7 @@
     "email": "trpsbill@gmail.com"
   },
   "metadata": {
-    "description": "Personal Claude skills",
-    "version": "1.0.0"
+    "description": "Personal Claude skills"
   },
   "plugins": [
     {
@@ -20,7 +19,7 @@
       },
       "repository": "https://github.com/trpsbill/skills",
       "skills": [
-        "./skills/mytradeledger"
+        "./skills/"
       ]
     }
   ]

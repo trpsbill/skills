@@ -10,7 +10,6 @@ description: >-
   journal, import, or export trades, or check P&L/balances on MyTradeLedger.
   Triggers: "show my MyTradeLedger trades", "log a BTC buy", "what's my realized
   P&L", "export my ledger to CSV", "my open positions", "import these trades".
-license: MIT
 ---
 
 # mytradeledger
