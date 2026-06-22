@@ -1,0 +1,22 @@
+{
+  "name": "trpsbill-skills",
+  "owner": {
+    "name": "trpsbill",
+    "email": "trpsbill@gmail.com"
+  },
+  "metadata": {
+    "description": "Personal Claude skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "mytradeledger",
+      "description": "Access and manage MyTradeLedger journaled crypto trades via the REST API — ledger entries, account balances and realized P&L, CSV export, asset registry, and metadata.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/mytradeledger"
+      ]
+    }
+  ]
+}
