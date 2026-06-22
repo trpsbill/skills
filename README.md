@@ -29,6 +29,26 @@ Each skill reads its own configuration from a host-local `.env` file in the skil
 directory (copied from the committed `.env.sample`). **`.env` files are
 gitignored and must never be committed** — they hold secrets like API tokens.
 
+## Plugin install
+
+This repository is also a Claude Code plugin marketplace, so you can install the
+skills as a plugin instead of symlinking them. In Claude Code, run:
+
+```bash
+/plugin marketplace add trpsbill/skills
+/plugin install mytradeledger-skills@trpsbill-skills
+```
+
+The equivalent from your terminal using the `claude` CLI:
+
+```bash
+claude plugin marketplace add trpsbill/skills
+claude plugin install mytradeledger-skills@trpsbill-skills
+```
+
+After installing, refresh later updates with `/plugin marketplace update` (or
+`claude plugin update`).
+
 ## License
 
 [MIT](./LICENSE) — see each skill's `LICENSE.txt` as well.
